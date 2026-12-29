@@ -1,31 +1,35 @@
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import About from "./components/About";
-import Stats from "./components/Stats";
-import Products from "./components/Products";
-import Services from "./components/Services";
-import Clients from "./components/Clients";
-import Contact from "./components/Contact";
+import Home from "./pages/Home";
+import AboutPage from "./pages/AboutPage";
+import ServicesPage from "./pages/ServicesPage";
+import ProjectsPage from "./pages/ProjectsPage";
+import TurnkeyProjectsPage from "./pages/TurnkeyProjectsPage";
+import ContactPage from "./pages/ContactPage";
 import Footer from "./components/Footer";
 import WhatsAppButton from "./components/WhatsAppButton";
 import ScrollTop from "./components/ScrollTop";
 
 function App() {
   return (
-    <div className="bg-slate-50 overflow-x-hidden" style={{ minHeight: '100vh' }}>
-      {/* <h1 className="text-4xl font-bold text-[#0B3B8C] p-10">TEST - Website is working!</h1> */}
-      <Navbar />
-      <Hero />
-      <About />
-      <Stats />
-      <Products />
-      <Services />
-      <Clients />
-      <Contact />
-      <Footer />
-      <WhatsAppButton />
-      <ScrollTop />
-    </div>
+    <Router basename="/GTP-India">
+      <div className="bg-white min-h-screen flex flex-col">
+        <Navbar />
+        <main className="flex-grow">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<AboutPage />} />
+            <Route path="/services" element={<ServicesPage />} />
+            <Route path="/projects" element={<ProjectsPage />} />
+            <Route path="/turnkey-projects" element={<TurnkeyProjectsPage />} />
+            <Route path="/contact" element={<ContactPage />} />
+          </Routes>
+        </main>
+        <Footer />
+        <WhatsAppButton />
+        <ScrollTop />
+      </div>
+    </Router>
   );
 }
 

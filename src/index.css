@@ -27,87 +27,34 @@ h1, h2, h3, h4, h5, h6 {
   color: white;
 }
 
-/* Subtle dot grid pattern for light sections */
-.bg-pattern-dots {
-  background-color: #f8fafc;
-  background-image: radial-gradient(circle, #cbd5e1 1px, transparent 1px);
-  background-size: 28px 28px;
+/* Refined Industrial Palette & Subtle Branding */
+:root {
+  --primary: #071A52;
+  --accent: #0B3B8C;
+  --light: #f8f9fa;
+  --gray: #64748b;
 }
 
-/* Subtle line grid pattern for white sections */
-.bg-pattern-grid {
-  background-color: #ffffff;
-  background-image:
-    linear-gradient(to right, #e2e8f0 1px, transparent 1px),
-    linear-gradient(to bottom, #e2e8f0 1px, transparent 1px);
-  background-size: 40px 40px;
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: white;
+  color: #334155;
+  -webkit-font-smoothing: antialiased;
 }
 
-/* GTP logo glow — cyan-blue + orange dual-tone */
-.logo-glow-wrap {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  height: auto;
-  width: auto;
+/* Subtle Industrial Card Style */
+.industrial-card {
+  background: #f8fafc;
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
 }
 
-.logo-glow-wrap::before {
-  content: "";
-  position: absolute;
-  inset: -10px;
-  border-radius: 50%;
-  background:
-    radial-gradient(circle at 35% 30%, rgba(0, 210, 255, 0.55) 0%, transparent 55%),
-    radial-gradient(circle at 65% 70%, rgba(255, 122, 0, 0.55) 0%, transparent 55%);
-  filter: blur(12px);
-  opacity: 0.9;
-  z-index: 0;
-  animation: logo-glow-pulse 3s ease-in-out infinite;
-}
-
-.logo-glow {
-  position: relative;
-  z-index: 1;
-  filter:
-    drop-shadow(0 0 5px rgba(0, 200, 255, 0.85))
-    drop-shadow(0 0 12px rgba(0, 140, 255, 0.55))
-    drop-shadow(0 0 7px rgba(255, 140, 0, 0.75))
-    drop-shadow(0 0 18px rgba(255, 100, 0, 0.4));
+.industrial-card:hover {
+  border-color: #e2e8f0;
+  transform: translateY(-5px);
 }
 
 
-@keyframes logo-glow-pulse {
-  0%, 100% { opacity: 0.75; transform: scale(1); }
-  50% { opacity: 1; transform: scale(1.06); }
-}
-
-/* About section factory image glow */
-.about-image-wrap {
-  box-shadow:
-    0 0 28px rgba(11, 59, 140, 0.4),
-    0 0 55px rgba(255, 122, 0, 0.25),
-    0 25px 50px rgba(11, 59, 140, 0.2);
-}
-
-.about-image-wrap::before {
-  content: "";
-  position: absolute;
-  inset: -10px;
-  border-radius: 1.75rem;
-  background:
-    radial-gradient(circle at 15% 20%, rgba(0, 210, 255, 0.45) 0%, transparent 55%),
-    radial-gradient(circle at 85% 80%, rgba(255, 122, 0, 0.45) 0%, transparent 55%);
-  filter: blur(18px);
-  opacity: 0.85;
-  z-index: -1;
-  animation: logo-glow-pulse 4s ease-in-out infinite;
-}
-
-.about-image {
-  filter:
-    drop-shadow(0 0 12px rgba(0, 180, 255, 0.35))
-    drop-shadow(0 0 24px rgba(255, 122, 0, 0.25));
-}

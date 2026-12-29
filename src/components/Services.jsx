@@ -41,127 +41,49 @@ const services = [
   },
 ];
 
-export default function Services() {
-  const [expanded, setExpanded] = useState(null);
+export default function Services({ limit }) {
+  const displayedServices = limit ? services.slice(0, limit) : services;
 
   return (
-    <section id="services" className="py-28 bg-pattern-dots overflow-hidden">
+    <section id="services" className="py-24 bg-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-6">
-
-        {/* Heading */}
         <div className="text-center mb-16">
-          <motion.p
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-[#FF7A00] font-bold uppercase tracking-widest text-sm mb-4 flex items-center justify-center gap-2"
-          >
-            <span className="w-8 h-0.5 bg-[#FF7A00]" />
-            Our Services
-            <span className="w-8 h-0.5 bg-[#FF7A00]" />
-          </motion.p>
-
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.15, duration: 0.8 }}
-            viewport={{ once: true }}
-            className="text-4xl md:text-5xl font-bold text-[#0B3B8C]"
-          >
-            Complete{" "}
-            <span className="text-[#FF7A00]">Cooling</span>{" "}
-            Solutions
-          </motion.h2>
-
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.25, duration: 0.8 }}
-            viewport={{ once: true }}
-            className="text-gray-500 mt-4 max-w-2xl mx-auto text-lg"
-          >
-            Installation, maintenance and engineering services for industrial refrigeration and cold storage systems.
-          </motion.p>
+          <h2 className="text-4xl font-bold text-[#071A52] mb-4">What we do</h2>
+          <div className="w-20 h-1 bg-[#0B3B8C] mx-auto rounded-full" />
         </div>
 
-        {/* Cards */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {services.map((service, i) => {
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {displayedServices.map((service, i) => {
             const Icon = service.icon;
-            const isExpanded = expanded === i;
             return (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, y: 50 }}
+                initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ delay: i * 0.08, duration: 0.6 }}
+                transition={{ delay: i * 0.1, duration: 0.5 }}
                 viewport={{ once: true }}
-                whileHover={{ y: -8 }}
-                onClick={() => setExpanded(isExpanded ? null : i)}
-                className="bg-white rounded-3xl p-8 shadow-lg border border-gray-100 cursor-pointer group relative overflow-hidden"
+                whileHover={{ y: -5 }}
+                className="bg-[#f8fafc] p-10 rounded-xl transition-all border border-transparent hover:border-[#e2e8f0] group cursor-pointer h-full"
               >
-
-                {/* Hover background sweep */}
-                <motion.div
-                  initial={{ x: "-100%", opacity: 0 }}
-                  whileHover={{ x: 0, opacity: 1 }}
-                  transition={{ duration: 0.4 }}
-                  className="absolute inset-0 bg-gradient-to-br from-[#071A52] to-[#0B3B8C] rounded-3xl"
-                />
-
-                <div className="relative z-10">
-                  {/* Icon */}
-                  <motion.div
-                    whileHover={{ rotate: 15, scale: 1.1 }}
-                    transition={{ type: "spring", stiffness: 300 }}
-                    className="w-16 h-16 rounded-2xl flex items-center justify-center text-2xl mb-6 transition-colors duration-300"
-                    style={{ backgroundColor: `${service.color}20`, color: service.color }}
-                  >
-                    <Icon />
-                  </motion.div>
-
-                  <h3 className="text-xl font-bold text-[#0B3B8C] group-hover:text-white transition-colors duration-300 mb-3">
-                    {service.title}
-                  </h3>
-
-                  <p className="text-gray-500 group-hover:text-gray-300 transition-colors duration-300 leading-7 text-sm">
-                    {service.description}
-                  </p>
-
-                  <motion.div
-                    className="flex items-center gap-2 mt-5 text-[#FF7A00] font-bold text-sm"
-                    whileHover={{ gap: "10px" }}
-                  >
-                    Learn More <FaArrowRight className="text-xs" />
-                  </motion.div>
+                <div className="w-14 h-14 bg-white rounded-lg flex items-center justify-center text-2xl text-[#0B3B8C] mb-8 shadow-sm group-hover:bg-[#0B3B8C] group-hover:text-white transition-all">
+                  <Icon />
                 </div>
 
+                <h3 className="text-2xl font-bold text-[#071A52] mb-4 group-hover:text-[#0B3B8C] transition-colors">
+                  {service.title}
+                </h3>
+
+                <p className="text-gray-600 leading-relaxed mb-8">
+                  {service.description}
+                </p>
+
+                <div className="inline-flex items-center gap-2 text-[#0B3B8C] font-bold group-hover:translate-x-1 transition-transform">
+                  Learn more →
+                </div>
               </motion.div>
             );
           })}
         </div>
-
-        {/* Bottom CTA */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.4, duration: 0.8 }}
-          viewport={{ once: true }}
-          className="mt-16 text-center"
-        >
-          <div className="inline-flex items-center gap-4 bg-white rounded-2xl p-6 shadow-xl border border-gray-100">
-            <p className="text-gray-600 font-medium">Need a customised solution?</p>
-            <motion.button
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.97 }}
-              onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
-              className="bg-[#FF7A00] text-white px-6 py-3 rounded-xl font-bold shadow-lg hover:bg-orange-600 transition-colors duration-300 flex items-center gap-2"
-            >
-              Contact Us <FaArrowRight className="text-xs" />
-            </motion.button>
-          </div>
-        </motion.div>
-
       </div>
     </section>
   );
