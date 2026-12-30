@@ -29,7 +29,7 @@ const services = [
     title: "Repair & Maintenance",
     description: "Expert maintenance and repair solutions for compressors and all cooling equipment.",
     color: "#FF7A00",
-    path: "/contact"
+    path: "/repair-maintenance"
   },
   {
     icon: FaIndustry,
