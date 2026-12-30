@@ -114,7 +114,7 @@ export default function PlantEngineeringPage() {
                   </ul>
                 </div>
                 <div className={`h-[400px] rounded-3xl overflow-hidden shadow-2xl ${flipped ? "lg:col-start-1 lg:row-start-1" : ""}`}>
-                  <img src={imageUrl(row.image)} alt={row.title} className="w-full h-full object-cover" />
+                  <img src={imageUrl(row.image)} alt={row.title} className="w-full h-full object-cover" loading="lazy" />
                 </div>
               </div>
             );

@@ -79,9 +79,11 @@ export default function RepairMaintenancePage() {
       {/* Feature Showcase Rows */}
       <section className="py-24">
         <div className="max-w-7xl mx-auto px-6 space-y-24">
-          {repairSections.map((section, idx) => (
-            <div key={idx} className={`grid lg:grid-cols-2 gap-12 items-center ${idx % 2 === 1 ? "lg:flex-row-reverse" : ""}`}>
-              <div className={idx % 2 === 1 ? "lg:text-right" : ""}>
+          {repairSections.map((section, idx) => {
+            const isEven = idx % 2 === 1;
+            return (
+              <div key={idx} className="grid lg:grid-cols-2 gap-12 items-center">
+                <div className={isEven ? "lg:col-start-2" : ""}>
                 <span className="text-[#FF7A00] font-bold uppercase tracking-widest text-xs">{section.eyebrow}</span>
                 <h2 className="text-3xl font-bold text-[#071A52] mt-2 mb-6">{section.title}</h2>
                 <p className="text-gray-600 mb-6">{section.desc}</p>
@@ -92,12 +94,13 @@ export default function RepairMaintenancePage() {
                     </li>
                   ))}
                 </ul>
+                </div>
+                <div className={`rounded-3xl overflow-hidden shadow-2xl h-[350px] ${isEven ? "lg:col-start-1 lg:row-start-1" : ""}`}>
+                  <img src={imageUrl(section.image)} alt={section.title} className="w-full h-full object-cover" loading="lazy" />
+                </div>
               </div>
-              <div className="rounded-3xl overflow-hidden shadow-2xl h-[350px]">
-                <img src={imageUrl(section.image)} alt={section.title} className="w-full h-full object-cover" />
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </section>
 

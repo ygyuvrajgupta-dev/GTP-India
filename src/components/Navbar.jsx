@@ -19,7 +19,7 @@ export default function Navbar() {
     { label: "Home", path: "/" },
     { label: "About", path: "/about" },
     { label: "Solutions", path: "/services" },
-    { label: "Industrial Products", path: "/materials" },
+    { label: "Materials", path: "/materials" },
     { label: "Contact", path: "/contact" },
   ];
 

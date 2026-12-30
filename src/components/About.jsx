@@ -157,6 +157,7 @@ export default function About() {
                   src={`${import.meta.env.BASE_URL}about/company-image.png`}
                   alt="Gopala Thermopacks factory"
                   className="w-full h-full object-cover about-image"
+                  loading="lazy"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#071A52]/40 via-transparent to-[#0B3B8C]/10 pointer-events-none" />
               </div>

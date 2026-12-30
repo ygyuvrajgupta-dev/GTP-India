@@ -18,7 +18,7 @@ import ScrollTop from "./components/ScrollTop";
 
 function App() {
   return (
-    <Router basename="/GTP-India">
+    <Router>
       <div className="bg-white min-h-screen flex flex-col">
         <Navbar />
         <main className="flex-grow">

@@ -70,6 +70,7 @@ export default function TurnkeyProjectsPage() {
             src={`${import.meta.env.BASE_URL}web_info_images/Explore_Turnkey_Projects/Turnkey_1.png`}
             alt="Turnkey Industrial Cold Storage"
             className="w-full h-full object-cover"
+            loading="lazy"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#071A52] via-[#071A52]/90 to-transparent" />
         </div>
@@ -117,6 +118,7 @@ export default function TurnkeyProjectsPage() {
                 src={`${import.meta.env.BASE_URL}web_info_images/Explore_Turnkey_Projects/Turnkey_2.png`}
                 alt="Turnkey Project Facility"
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
               />
             </div>
             <div className="rounded-2xl overflow-hidden shadow-lg h-64">
@@ -124,6 +126,7 @@ export default function TurnkeyProjectsPage() {
                 src={`${import.meta.env.BASE_URL}web_info_images/Explore_Turnkey_Projects/Turnkey_3.png`}
                 alt="Refrigeration Machinery"
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
               />
             </div>
             <div className="rounded-2xl overflow-hidden shadow-lg h-64">
@@ -131,6 +134,7 @@ export default function TurnkeyProjectsPage() {
                 src={`${import.meta.env.BASE_URL}web_info_images/Explore_Turnkey_Projects/Turnkey_4.png`}
                 alt="Insulation & Panels"
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
               />
             </div>
           </div>
@@ -174,6 +178,7 @@ export default function TurnkeyProjectsPage() {
             src={`${import.meta.env.BASE_URL}web_info_images/Explore_Turnkey_Projects/Turnkey_5.png`}
             alt="Industrial background"
             className="w-full h-full object-cover"
+            loading="lazy"
           />
         </div>
 
@@ -246,6 +251,7 @@ export default function TurnkeyProjectsPage() {
               src={`${import.meta.env.BASE_URL}web_info_images/Explore_Turnkey_Projects/Turnkey_6.png`}
               alt="Completed Turnkey Project"
               className="w-full h-full object-cover"
+              loading="lazy"
             />
           </div>
         </div>

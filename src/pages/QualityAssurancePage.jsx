@@ -114,6 +114,7 @@ export default function QualityAssurancePage() {
                 src={assetUrl("correct charecter.png")}
                 alt="Gopala Thermopacks Quality Engineering Specialist"
                 className="w-full max-w-md h-auto object-contain drop-shadow-2xl relative z-10 hover:scale-[1.02] transition-transform duration-300"
+                loading="lazy"
               />
             </motion.div>
           </div>
@@ -155,6 +156,7 @@ export default function QualityAssurancePage() {
                 src={assetUrl("check 1.png")}
                 alt="EPS Thermal Testing Lab and Quality Checking"
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
               />
             </div>
             <div className="space-y-6">
@@ -216,6 +218,7 @@ export default function QualityAssurancePage() {
                 src={assetUrl("check 1 W.png")}
                 alt="Warehouse, Crating and Dispatch Verification"
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
               />
             </div>
           </div>

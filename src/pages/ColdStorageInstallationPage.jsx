@@ -76,7 +76,7 @@ export default function ColdStorageInstallationPage() {
                   </ul>
                 </div>
                 <div className={`rounded-3xl overflow-hidden shadow-2xl h-[380px] bg-slate-100 ${isEven ? "lg:col-start-1 lg:row-start-1" : ""}`}>
-                  <img src={imageUrl(row.image)} alt={row.title} className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <img src={imageUrl(row.image)} alt={row.title} className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
                 </div>
               </div>
             );
