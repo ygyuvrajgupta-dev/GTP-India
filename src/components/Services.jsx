@@ -1,6 +1,6 @@
-import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { FaTools, FaSnowflake, FaCogs, FaWrench, FaIndustry, FaShieldAlt, FaArrowRight } from "react-icons/fa";
+import { motion } from "framer-motion";
+import { FaTools, FaSnowflake, FaCogs, FaWrench, FaIndustry, FaShieldAlt } from "react-icons/fa";
+import { useNavigate } from "react-router-dom";
 
 const services = [
   {
@@ -8,40 +8,47 @@ const services = [
     title: "Cold Storage Installation",
     description: "Complete design, supply and installation of cold storage plants for industrial and commercial applications.",
     color: "#0B3B8C",
+    path: "/cold-storage-installation"
   },
   {
     icon: FaTools,
     title: "AMC Services",
     description: "Annual Maintenance Contracts to ensure long-term performance and reliability of your systems.",
     color: "#FF7A00",
+    path: "/contact"
   },
   {
     icon: FaCogs,
     title: "Industrial Refrigeration",
     description: "Advanced refrigeration systems for food processing, dairy and pharmaceutical industries.",
     color: "#0B3B8C",
+    path: "/contact"
   },
   {
     icon: FaWrench,
     title: "Repair & Maintenance",
     description: "Expert maintenance and repair solutions for compressors and all cooling equipment.",
     color: "#FF7A00",
+    path: "/contact"
   },
   {
     icon: FaIndustry,
     title: "Plant Engineering",
     description: "Customized engineering solutions tailored to your specific industrial requirements.",
     color: "#0B3B8C",
+    path: "/contact"
   },
   {
     icon: FaShieldAlt,
     title: "Quality Assurance",
     description: "Strict quality standards with durable, energy-efficient systems and ISO certification.",
     color: "#FF7A00",
+    path: "/contact"
   },
 ];
 
 export default function Services({ limit }) {
+  const navigate = useNavigate();
   const displayedServices = limit ? services.slice(0, limit) : services;
 
   return (
@@ -63,6 +70,7 @@ export default function Services({ limit }) {
                 transition={{ delay: i * 0.1, duration: 0.5 }}
                 viewport={{ once: true }}
                 whileHover={{ y: -5 }}
+                onClick={() => navigate(service.path)}
                 className="bg-[#f8fafc] p-10 rounded-xl transition-all border border-transparent hover:border-[#e2e8f0] group cursor-pointer h-full"
               >
                 <div className="w-14 h-14 bg-white rounded-lg flex items-center justify-center text-2xl text-[#0B3B8C] mb-8 shadow-sm group-hover:bg-[#0B3B8C] group-hover:text-white transition-all">
