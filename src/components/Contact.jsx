@@ -160,7 +160,7 @@ export default function Contact() {
             </div>
             <h3 className="text-2xl font-bold text-[#0B3B8C] mb-4">Email</h3>
             <p className="text-gray-600 break-all">
-              gopalatharmopack@gmail.com
+              info@gopalathermopacks.com
             </p>
           </motion.div>
 

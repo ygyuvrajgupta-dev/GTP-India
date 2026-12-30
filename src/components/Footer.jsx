@@ -61,8 +61,8 @@ export default function Footer() {
               <a href="tel:+917232922333" className="flex gap-3 hover:text-white transition-colors">
                 <FaPhoneAlt className="mt-1 flex-shrink-0" /> +91 7232922333
               </a>
-              <a href="mailto:gopalatharmopack@gmail.com" className="flex gap-3 hover:text-white transition-colors break-all">
-                <FaEnvelope className="mt-1 flex-shrink-0" /> gopalatharmopack@gmail.com
+              <a href="mailto:info@gopalathermopacks.com" className="flex gap-3 hover:text-white transition-colors break-all">
+                <FaEnvelope className="mt-1 flex-shrink-0" /> info@gopalathermopacks.com
               </a>
               <div className="flex gap-3">
                 <FaMapMarkerAlt className="mt-1 flex-shrink-0" />

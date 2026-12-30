@@ -152,7 +152,7 @@ export default function RepairMaintenancePage() {
               <FaPhoneAlt className="text-[#FF7A00]" /> +91 9838700617 | +91 7232922333 | +91 8052875755 | +91 9628665656
             </span>
             <span className="flex items-center gap-2">
-              <FaEnvelope className="text-[#FF7A00]" /> gopalatharmopack@gmail.com
+              <FaEnvelope className="text-[#FF7A00]" /> info@gopalathermopacks.com
             </span>
           </div>
         </div>

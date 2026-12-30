@@ -327,7 +327,7 @@ export default function QualityAssurancePage() {
             </div>
             <div className="flex items-center gap-2">
               <FaEnvelope className="text-[#F97316]" />
-              <span>gopalatharmopack@gmail.com</span>
+              <span>info@gopalathermopacks.com</span>
             </div>
           </div>
         </div>
