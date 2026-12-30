@@ -7,6 +7,7 @@ import ProjectsPage from "./pages/ProjectsPage";
 import TurnkeyProjectsPage from "./pages/TurnkeyProjectsPage";
 import ColdStorageInstallationPage from "./pages/ColdStorageInstallationPage";
 import AmcServicesPage from "./pages/AmcServicesPage";
+import IndustrialRefrigerationPage from "./pages/IndustrialRefrigerationPage";
 import ContactPage from "./pages/ContactPage";
 import Footer from "./components/Footer";
 import WhatsAppButton from "./components/WhatsAppButton";
@@ -26,6 +27,7 @@ function App() {
             <Route path="/turnkey-projects" element={<TurnkeyProjectsPage />} />
             <Route path="/cold-storage-installation" element={<ColdStorageInstallationPage />} />
             <Route path="/amc-services" element={<AmcServicesPage />} />
+            <Route path="/industrial-refrigeration" element={<IndustrialRefrigerationPage />} />
             <Route path="/contact" element={<ContactPage />} />
           </Routes>
         </main>

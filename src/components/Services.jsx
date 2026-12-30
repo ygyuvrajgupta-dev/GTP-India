@@ -22,7 +22,7 @@ const services = [
     title: "Industrial Refrigeration",
     description: "Advanced refrigeration systems for food processing, dairy and pharmaceutical industries.",
     color: "#0B3B8C",
-    path: "/contact"
+    path: "/industrial-refrigeration"
   },
   {
     icon: FaWrench,
