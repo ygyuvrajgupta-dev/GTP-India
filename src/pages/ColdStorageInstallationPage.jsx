@@ -62,8 +62,8 @@ export default function ColdStorageInstallationPage() {
           {coldStorageRows.map((row, idx) => {
             const isEven = idx % 2 === 1;
             return (
-              <div key={idx} className={`grid lg:grid-cols-2 gap-12 items-center ${isEven ? "lg:flex-row-reverse" : ""}`}>
-                <div>
+              <div key={idx} className="grid lg:grid-cols-2 gap-12 items-center">
+                <div className={isEven ? "lg:col-start-2 lg:row-start-1" : ""}>
                   <span className="text-[#FF7A00] font-bold uppercase tracking-widest text-xs">Phase 0{idx + 1}</span>
                   <h2 className="text-2xl md:text-4xl font-bold text-[#071A52] mt-1 mb-6">{row.title}</h2>
                   <p className="text-gray-600 leading-relaxed mb-6">{row.desc}</p>
@@ -75,7 +75,7 @@ export default function ColdStorageInstallationPage() {
                     ))}
                   </ul>
                 </div>
-                <div className="rounded-3xl overflow-hidden shadow-2xl h-[380px] bg-slate-100">
+                <div className={`rounded-3xl overflow-hidden shadow-2xl h-[380px] bg-slate-100 ${isEven ? "lg:col-start-1 lg:row-start-1" : ""}`}>
                   <img src={imageUrl(row.image)} alt={row.title} className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
               </div>

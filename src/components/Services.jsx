@@ -36,7 +36,7 @@ const services = [
     title: "Plant Engineering",
     description: "Customized engineering solutions tailored to your specific industrial requirements.",
     color: "#0B3B8C",
-    path: "/contact"
+    path: "/plant-engineering"
   },
   {
     icon: FaShieldAlt,

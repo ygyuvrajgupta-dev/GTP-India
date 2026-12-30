@@ -9,6 +9,7 @@ import ColdStorageInstallationPage from "./pages/ColdStorageInstallationPage";
 import AmcServicesPage from "./pages/AmcServicesPage";
 import IndustrialRefrigerationPage from "./pages/IndustrialRefrigerationPage";
 import RepairMaintenancePage from "./pages/RepairMaintenancePage";
+import PlantEngineeringPage from "./pages/PlantEngineeringPage";
 import ContactPage from "./pages/ContactPage";
 import Footer from "./components/Footer";
 import WhatsAppButton from "./components/WhatsAppButton";
@@ -30,6 +31,7 @@ function App() {
             <Route path="/amc-services" element={<AmcServicesPage />} />
             <Route path="/industrial-refrigeration" element={<IndustrialRefrigerationPage />} />
             <Route path="/repair-maintenance" element={<RepairMaintenancePage />} />
+            <Route path="/plant-engineering" element={<PlantEngineeringPage />} />
             <Route path="/contact" element={<ContactPage />} />
           </Routes>
         </main>
