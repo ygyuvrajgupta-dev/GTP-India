@@ -43,7 +43,7 @@ const services = [
     title: "Quality Assurance",
     description: "Strict quality standards with durable, energy-efficient systems and ISO certification.",
     color: "#FF7A00",
-    path: "/contact"
+    path: "/quality-assurance"
   },
 ];
 
