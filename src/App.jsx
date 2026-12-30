@@ -3,7 +3,7 @@ import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import AboutPage from "./pages/AboutPage";
 import ServicesPage from "./pages/ServicesPage";
-import ProjectsPage from "./pages/ProjectsPage";
+import MaterialPage from "./pages/MaterialPage";
 import TurnkeyProjectsPage from "./pages/TurnkeyProjectsPage";
 import ColdStorageInstallationPage from "./pages/ColdStorageInstallationPage";
 import AmcServicesPage from "./pages/AmcServicesPage";
@@ -26,7 +26,7 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/services" element={<ServicesPage />} />
-            <Route path="/projects" element={<ProjectsPage />} />
+            <Route path="/materials" element={<MaterialPage />} />
             <Route path="/turnkey-projects" element={<TurnkeyProjectsPage />} />
             <Route path="/cold-storage-installation" element={<ColdStorageInstallationPage />} />
             <Route path="/amc-services" element={<AmcServicesPage />} />

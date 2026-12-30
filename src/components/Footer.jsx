@@ -10,7 +10,7 @@ const quickLinks = [
   { label: "Home", path: "/" },
   { label: "About", path: "/about" },
   { label: "Solutions", path: "/services" },
-  { label: "Projects", path: "/projects" },
+  { label: "Materials", path: "/materials" },
   { label: "Turnkey Projects", path: "/turnkey-projects" },
   { label: "Contact", path: "/contact" },
 ];
