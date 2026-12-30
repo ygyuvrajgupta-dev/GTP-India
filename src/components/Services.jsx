@@ -15,7 +15,7 @@ const services = [
     title: "AMC Services",
     description: "Annual Maintenance Contracts to ensure long-term performance and reliability of your systems.",
     color: "#FF7A00",
-    path: "/contact"
+    path: "/amc-services"
   },
   {
     icon: FaCogs,
