@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
 import { FaPhoneAlt, FaCheckCircle, FaMapMarkerAlt, FaEnvelope } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
+import SEO from "../components/SEO";
+import FAQ from "../components/FAQ";
 
 const engineeringSections = [
   {
@@ -80,6 +82,7 @@ export default function PlantEngineeringPage() {
 
   return (
     <div className="bg-white">
+      <SEO />
       <section className="relative py-24 bg-[#071A52] text-white overflow-hidden">
         <div className="absolute inset-0 opacity-20">
           <img src={imageUrl("Plant 1.png")} alt="Engineering Excellence" className="w-full h-full object-cover" />
@@ -161,6 +164,9 @@ export default function PlantEngineeringPage() {
           </div>
         </div>
       </section>
+
+      <FAQ pagePath="/plant-engineering" />
+
     </div>
   );
 }

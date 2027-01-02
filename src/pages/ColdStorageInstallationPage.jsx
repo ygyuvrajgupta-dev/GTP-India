@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
 import { FaPhoneAlt, FaCheckCircle } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
+import SEO from "../components/SEO";
+import FAQ from "../components/FAQ";
 
 const coldStorageRows = [
   {
@@ -36,6 +38,7 @@ export default function ColdStorageInstallationPage() {
 
   return (
     <div className="bg-white">
+      <SEO />
       {/* Hero Section */}
       <section className="relative py-24 bg-[#071A52] text-white overflow-hidden">
         <div className="absolute inset-0 opacity-20">
@@ -133,6 +136,9 @@ export default function ColdStorageInstallationPage() {
           </div>
         </div>
       </section>
+
+      <FAQ pagePath="/cold-storage-installation" />
+
     </div>
   );
 }

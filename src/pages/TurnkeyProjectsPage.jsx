@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
 import { FaCheckCircle, FaDraftingCompass, FaIndustry, FaTools, FaBolt, FaCogs, FaWarehouse, FaPhoneAlt } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
+import SEO from "../components/SEO";
+import FAQ from "../components/FAQ";
 
 const turnkeyCovers = [
   {
@@ -63,6 +65,7 @@ export default function TurnkeyProjectsPage() {
 
   return (
     <div className="bg-white">
+      <SEO />
       {/* Hero Section */}
       <section className="relative min-h-[70vh] flex items-center bg-[#071A52] text-white overflow-hidden py-24">
         <div className="absolute inset-0 opacity-25">
@@ -283,6 +286,9 @@ export default function TurnkeyProjectsPage() {
           </div>
         </div>
       </section>
+
+      <FAQ pagePath="/turnkey-projects" />
+
     </div>
   );
 }

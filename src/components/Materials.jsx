@@ -100,7 +100,7 @@ export default function Materials() {
             className="text-[#FF7A00] font-bold uppercase tracking-widest text-sm mb-4 flex items-center justify-center gap-2"
           >
             <span className="w-8 h-0.5 bg-[#FF7A00]" />
-            ALL TYPE OF INDUSTRIAL AND DOMESTIC REFRIGERATION & INSULATION MATERIALS ARE AVAILABLE
+            Premium Materials & Components for Industrial Refrigeration
             <span className="w-8 h-0.5 bg-[#FF7A00]" />
           </motion.p>
           <motion.h2
@@ -121,7 +121,7 @@ export default function Materials() {
             viewport={{ once: true }}
             className="text-gray-500 mt-4 max-w-3xl mx-auto text-lg"
           >
-            Sourced from verified suppliers and manufactured to exacting standards — every component that goes into a Gopala Thermopacks system is selected for reliability, efficiency, and long service life.
+            Sourced from verified suppliers and manufactured to exacting standards — every component that goes into a Gopala Thermopacks system is selected for reliability, efficiency, and long service life. From PUF/PIR panels and EPS insulation to compressors and control panels, we supply the complete material ecosystem for cold storage and industrial refrigeration projects across India.
           </motion.p>
         </div>
 

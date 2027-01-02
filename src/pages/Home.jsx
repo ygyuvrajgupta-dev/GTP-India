@@ -2,12 +2,14 @@ import Hero from "../components/Hero";
 import Services from "../components/Services";
 import Clients from "../components/Clients";
 import { useNavigate } from "react-router-dom";
+import SEO from "../components/SEO";
 
 export default function Home() {
   const navigate = useNavigate();
 
   return (
     <div className="bg-white">
+      <SEO />
       <Hero />
 
       {/* Short Credibility Section */}

@@ -1,11 +1,18 @@
 import { motion } from "framer-motion";
-import { FaCheckCircle, FaAward, FaUsers, FaLeaf } from "react-icons/fa";
+import { FaCheckCircle, FaAward, FaUsers, FaLeaf, FaBuilding, FaIndustry, FaShieldAlt, FaMapMarkerAlt } from "react-icons/fa";
 
 const features = [
-  { icon: <FaLeaf />, title: "Low Power Consumption", desc: "Energy-efficient systems that reduce operational costs." },
-  { icon: <FaAward />, title: "Superior Quality", desc: "ISO certified materials and components throughout." },
+  { icon: <FaLeaf />, title: "Low Power Consumption", desc: "Energy-efficient systems that reduce operational costs by up to 30%." },
+  { icon: <FaAward />, title: "Superior Quality", desc: "ISO 9001:2015 certified materials and components throughout." },
   { icon: <FaCheckCircle />, title: "Easy Installation", desc: "Designed for rapid deployment with minimal downtime." },
-  { icon: <FaUsers />, title: "Long Service Life", desc: "Built to last with 24/7 after-sales support." },
+  { icon: <FaUsers />, title: "Long Service Life", desc: "Built to last with 24/7 after-sales support across India." },
+];
+
+const companyHighlights = [
+  { icon: <FaBuilding />, title: "35+ Years Experience", desc: "Established in 2007, serving India's leading industrial brands" },
+  { icon: <FaIndustry />, title: "500+ Projects Delivered", desc: "Cold storage plants, refrigeration systems, and turnkey projects across India" },
+  { icon: <FaShieldAlt />, title: "ISO 9001:2015 Certified", desc: "Quality and Environment Management Systems certified" },
+  { icon: <FaMapMarkerAlt />, title: "Pan-India Service Network", desc: "Offices in Kanpur (HQ), Maharajpur, and Pune with field engineers nationwide" }
 ];
 
 const containerVariants = {
@@ -75,12 +82,49 @@ export default function About() {
               viewport={{ once: true }}
               className="text-gray-600 leading-8 text-lg mb-10"
             >
-              With a highly skilled team, we provide energy-efficient, durable,
+              With a highly skilled team of engineers and technicians, we provide energy-efficient, durable,
               and high-performance cooling solutions for food processing, dairy,
-              pharmaceuticals, and industrial applications.
+              pharmaceuticals, agricultural produce, and industrial applications across India.
             </motion.p>
 
+            {/* Company Highlights */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.5, duration: 0.8 }}
+              viewport={{ once: true }}
+              className="grid sm:grid-cols-2 gap-4 mb-10"
+            >
+              {companyHighlights.map((h, i) => (
+                <motion.div
+                  key={i}
+                  variants={cardVariants}
+                  whileHover={{ scale: 1.04, y: -4 }}
+                  className="bg-white rounded-2xl p-5 shadow-lg border border-gray-100 flex gap-4 items-start"
+                >
+                  <div className="w-10 h-10 rounded-xl bg-[#FF7A00]/10 text-[#FF7A00] flex items-center justify-center text-lg flex-shrink-0">
+                    {h.icon}
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-[#071A52] text-base">{h.title}</h3>
+                    <p className="text-gray-500 text-sm mt-1 leading-relaxed">{h.desc}</p>
+                  </div>
+                </motion.div>
+              ))}
+            </motion.div>
+
             {/* Feature cards */}
+            <motion.p
+              initial={{ opacity: 0, y: 10 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.5 }}
+              viewport={{ once: true }}
+              className="text-[#FF7A00] font-bold uppercase tracking-widest text-sm mb-4 flex items-center gap-2"
+            >
+              <span className="w-8 h-0.5 bg-[#FF7A00] inline-block" />
+              Our Core Strengths
+            </motion.p>
+
             <motion.div
               variants={containerVariants}
               initial="hidden"

@@ -1,0 +1,16 @@
+# Robots.txt for Gopala Thermopacks India Pvt. Ltd.
+# Allow all crawlers to access the entire site
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://gopalathermopacks.com/sitemap.xml
+
+# Disallow private/admin paths (none currently exist)
+# Disallow: /admin/
+# Disallow: /api/
+# Disallow: /private/
+
+# Crawl-delay for polite crawling (optional)
+# Crawl-delay: 10

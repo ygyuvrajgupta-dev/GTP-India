@@ -6,44 +6,50 @@ const services = [
   {
     icon: FaSnowflake,
     title: "Cold Storage Installation",
-    description: "Complete design, supply and installation of cold storage plants for industrial and commercial applications.",
+    description: "Complete design, supply, installation, and commissioning of cold storage plants for vegetables, fruits, seeds, dairy, pharmaceuticals, and frozen food storage. Custom temperature ranges from +15°C to -40°C.",
     color: "#0B3B8C",
-    path: "/cold-storage-installation"
+    path: "/cold-storage-installation",
+    keywords: ["cold storage installation India", "cold storage plant construction", "vegetable cold storage", "pharmaceutical cold storage", "fruit ripening chamber"]
   },
   {
     icon: FaTools,
     title: "AMC Services",
-    description: "Annual Maintenance Contracts to ensure long-term performance and reliability of your systems.",
+    description: "Comprehensive Annual Maintenance Contracts for cold storage and industrial refrigeration plants. Includes preventive maintenance, compressor servicing, electrical panel checks, insulation audits, and 24/7 breakdown support across India.",
     color: "#FF7A00",
-    path: "/amc-services"
+    path: "/amc-services",
+    keywords: ["cold storage AMC services", "annual maintenance contract refrigeration", "compressor maintenance", "refrigeration plant AMC", "preventive maintenance cold storage"]
   },
   {
     icon: FaCogs,
     title: "Industrial Refrigeration",
-    description: "Advanced refrigeration systems for food processing, dairy and pharmaceutical industries.",
+    description: "Advanced industrial refrigeration systems for food processing, dairy, and pharmaceutical industries. Ammonia compressors, evaporative condensers, cooling towers, air cooling units, and refrigerant handling components.",
     color: "#0B3B8C",
-    path: "/industrial-refrigeration"
+    path: "/industrial-refrigeration",
+    keywords: ["industrial refrigeration systems India", "ammonia compressor manufacturer", "evaporative condensers", "industrial cooling towers", "refrigeration machinery supplier"]
   },
   {
     icon: FaWrench,
     title: "Repair & Maintenance",
-    description: "Expert maintenance and repair solutions for compressors and all cooling equipment.",
+    description: "Expert repair and maintenance for industrial refrigeration plants and cold storage facilities. Compressor overhaul, condenser repair, electrical panel troubleshooting, insulation repair, and air handling system servicing.",
     color: "#FF7A00",
-    path: "/repair-maintenance"
+    path: "/repair-maintenance",
+    keywords: ["industrial refrigeration repair", "cold storage repair services", "compressor overhaul", "refrigeration plant maintenance", "electrical panel repair"]
   },
   {
     icon: FaIndustry,
     title: "Plant Engineering",
-    description: "Customized engineering solutions tailored to your specific industrial requirements.",
+    description: "Custom plant engineering solutions for cold storage and industrial refrigeration. Refrigeration plant design, electrical control panel engineering, thermal insulation systems, and end-to-end project execution with ISO-certified quality.",
     color: "#0B3B8C",
-    path: "/plant-engineering"
+    path: "/plant-engineering",
+    keywords: ["plant engineering services India", "cold storage engineering", "industrial refrigeration design", "electrical control panel engineering", "thermal insulation engineering"]
   },
   {
     icon: FaShieldAlt,
     title: "Quality Assurance",
-    description: "Strict quality standards with durable, energy-efficient systems and ISO certification.",
+    description: "ISO 9001:2015 certified quality assurance for industrial refrigeration and cold storage systems. 6-point quality policy, in-process testing, R&D-led improvement, organized warehousing, trusted by Indian Railways, NTPC, Britannia & more.",
     color: "#FF7A00",
-    path: "/quality-assurance"
+    path: "/quality-assurance",
+    keywords: ["ISO 9001 cold storage manufacturer", "quality assurance refrigeration", "cold storage testing standards", "ISO certified refrigeration company", "quality control industrial cooling"]
   },
 ];
 

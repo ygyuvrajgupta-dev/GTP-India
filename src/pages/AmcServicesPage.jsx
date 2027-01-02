@@ -13,6 +13,8 @@ import {
   FaClipboardCheck,
 } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
+import SEO from "../components/SEO";
+import FAQ from "../components/FAQ";
 
 const amcImages = [
   { file: "AMC 1.png", title: "Compressor Servicing", desc: "Routine inspection and maintenance of ammonia, Bitzer & ELGI compressors." },
@@ -119,6 +121,7 @@ export default function AmcServicesPage() {
 
   return (
     <div className="bg-white">
+      <SEO />
       {/* Hero Section */}
       <section className="relative py-24 bg-[#071A52] text-white overflow-hidden">
         <div className="absolute inset-0 opacity-25">
@@ -307,6 +310,9 @@ export default function AmcServicesPage() {
           </div>
         </div>
       </section>
+
+      <FAQ pagePath="/amc-services" />
+
     </div>
   );
 }

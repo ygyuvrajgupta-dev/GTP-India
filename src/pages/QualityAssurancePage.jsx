@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
 import { FaPhoneAlt, FaCheckCircle, FaMapMarkerAlt, FaEnvelope, FaShieldAlt } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
+import SEO from "../components/SEO";
+import FAQ from "../components/FAQ";
 
 const assetUrl = (file) => `${import.meta.env.BASE_URL}web_info_images/Quality Assurancs/${encodeURIComponent(file)}`;
 
@@ -56,6 +58,7 @@ export default function QualityAssurancePage() {
 
   return (
     <div className="bg-white">
+      <SEO />
       {/* 1. Hero Section (Split Layout with Cutout Character) */}
       <section className="relative bg-[#0F2B5B] text-white overflow-hidden py-16 md:py-24">
         {/* Subtle background glow & accents */}
@@ -332,6 +335,9 @@ export default function QualityAssurancePage() {
           </div>
         </div>
       </section>
+
+      <FAQ pagePath="/quality-assurance" />
+
     </div>
   );
 }
